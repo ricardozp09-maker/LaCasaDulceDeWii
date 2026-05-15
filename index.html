@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>La casa dulce de Wii | Hecho en casa Bakery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Plus+Jakarta+Sans:wght@400..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-container": "#f497ad",
+                      "inverse-primary": "#ffb1c2",
+                      "on-primary": "#ffffff",
+                      "on-primary-fixed": "#3d0319",
+                      "on-tertiary": "#ffffff",
+                      "surface": "#fdf9f0",
+                      "secondary-fixed": "#c0ecdb",
+                      "secondary-container": "#bde9d8",
+                      "secondary": "#3e6659",
+                      "on-tertiary-container": "#594000",
+                      "on-secondary-container": "#426a5d",
+                      "inverse-surface": "#31312b",
+                      "surface-variant": "#e6e2d9",
+                      "background": "#fdf9f0",
+                      "error-container": "#ffdad6",
+                      "on-background": "#1c1c17",
+                      "outline-variant": "#d8c1c4",
+                      "surface-bright": "#fdf9f0",
+                      "tertiary-fixed": "#ffdfa0",
+                      "on-error": "#ffffff",
+                      "surface-container-high": "#ece8df",
+                      "on-secondary-fixed": "#002018",
+                      "outline": "#857275",
+                      "surface-tint": "#92465a",
+                      "primary-fixed": "#ffd9e0",
+                      "on-secondary": "#ffffff",
+                      "surface-container-highest": "#e6e2d9",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container": "#f1eee5",
+                      "secondary-fixed-dim": "#a4d0bf",
+                      "tertiary-fixed-dim": "#e8c170",
+                      "on-primary-container": "#722d41",
+                      "on-tertiary-fixed": "#261a00",
+                      "primary": "#92465a",
+                      "error": "#ba1a1a",
+                      "on-tertiary-fixed-variant": "#5c4300",
+                      "tertiary": "#775a12",
+                      "tertiary-container": "#d2ad5e",
+                      "surface-container-low": "#f7f3ea",
+                      "on-error-container": "#93000a",
+                      "primary-fixed-dim": "#ffb1c2",
+                      "on-surface": "#1c1c17",
+                      "on-primary-fixed-variant": "#752f43",
+                      "inverse-on-surface": "#f4f0e8",
+                      "surface-dim": "#dddad1",
+                      "on-secondary-fixed-variant": "#254e42",
+                      "on-surface-variant": "#534346"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "container-max": "1280px",
+                      "unit": "8px",
+                      "section-padding": "80px",
+                      "gutter": "24px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Bricolage Grotesque"
+                      ],
+                      "headline-md": [
+                              "Bricolage Grotesque"
+                      ],
+                      "display-lg": [
+                              "Bricolage Grotesque"
+                      ],
+                      "headline-lg-mobile": [
+                              "Bricolage Grotesque"
+                      ],
+                      "label-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-md": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "56px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: #fdf9f0; /* surface */
+            color: #1c1c17; /* on-surface */
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md fixed top-0 w-full z-50 bg-surface-container-low/50 dark:bg-surface-container-high/50 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-primary dark:text-inverse-primary tracking-tight">
+                La casa dulce de Wii
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary dark:border-inverse-primary pb-1 font-body-md text-body-md hover:scale-105 transition-transform duration-300" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md hover:scale-105 transition-transform duration-300" href="#productos">Products</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md hover:scale-105 transition-transform duration-300" href="#nosotros">About Us</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md hover:scale-105 transition-transform duration-300" href="#recomendaciones">Recommendations</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md hover:scale-105 transition-transform duration-300" href="#contacto">Contact</a>
+</div>
+<a href="https://wa.me/523343249654" target="_blank" rel="noopener noreferrer" class="hidden md:inline-block text-center bg-primary text-on-primary px-6 py-3 rounded-md font-label-md text-label-md hover:bg-on-primary-fixed-variant transition-all hover:-translate-y-0.5 shadow-[0_4px_14px_0_rgba(146,70,90,0.2)] active:scale-95 duration-200">
+                Haz tu pedido
+            </a>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface p-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- 1. Hero Section -->
+<section class="relative min-h-[80vh] flex items-center justify-center px-margin-mobile md:px-margin-desktop overflow-hidden bg-primary-fixed/20 dark:bg-primary-fixed-dim/10">
+<div class="relative z-10 max-w-container-max w-full mx-auto grid md:grid-cols-2 gap-gutter items-center py-12">
+<div class="max-w-xl order-2 md:order-1">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-6 drop-shadow-sm">
+                        Endulza tus momentos con un toque <span class="text-primary italic">hecho en casa</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-md">
+                        Descubre la magia de la repostería hecha con pasión, ingredientes de primera calidad y un diseño que enamora a primera vista.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a href="https://wa.me/523343249654" target="_blank" rel="noopener noreferrer" class="text-center bg-primary text-on-primary px-8 py-4 rounded-md font-label-md text-label-md hover:bg-on-primary-fixed-variant transition-all hover:-translate-y-1 shadow-[0_8px_24px_-4px_rgba(146,70,90,0.3)]">
+                            Haz tu pedido ahora
+                        </a>
+</div>
+</div>
+<div class="flex justify-center items-center order-1 md:order-2 mb-8 md:mb-0">
+<img alt="La casa dulce de Wii" class="w-full max-w-lg object-contain rounded-full shadow-2xl border-8 border-surface-container-lowest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLuXiTMVNVAVYAJiS2qxrLYvn217XU4YUcjTzLepyxD2UotzA9fKOhiRvowBa0cQwmc5o0T2KH1fz26HHnYue65Oqu_yEeD55w44dSStR93nb8-EGBwt2tcIWZgPKJe6gE0MCW2r0Njv7hAb60MBU9ABERLPYV3wTbfHkLtx4IqVVd6lCMBqrFZwoN0C54Mj7wAtfFV_lZk8ER5331mVME7YGFTm0MrqP_5RiJdvhwWSp2AXM9DHrzoKu1NdRXS8FILO4WNuZgn8th"/>
+</div>
+</div>
+</section>
+<!-- 2. "Nuestros Productos" Section -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-surface-container-lowest" id="productos">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Nuestros Productos</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Cada creación es una obra de arte comestible, horneada diariamente con amor y dedicación.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Product Card 1 -->
+<div class="group bg-surface rounded-xl border border-surface-variant overflow-hidden hover:shadow-[0_12px_32px_-8px_rgba(146,70,90,0.15)] transition-all duration-300 relative">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img alt="Chocolate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPaLMzSnM9QWcIvM26pBOSGxO9TSzEhttXQNkbygEpkx4ZPg1_JQ6dKJJeIKCFGh-8JYxG2gBA2SJNKF6d_FwaBkg7p3I-bxJASi94dMj34ye6AplMtKlvdSEiTYAQjfP83Mlik2k-BJrkg9Uqjvr0dyXEOKLDD8c0LAGDOm6ZbHyp9lAF1tb1XL5beWnt7zChEn4ZjJHpufRUvCs4o0E4qExyoTrjGuHus0C2Gf4OoKGicROk77irpsUPXv9Qp2hk29YtJqXwW6GB"/>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-[20px] font-semibold text-on-surface mb-2">Chocolate</h3>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group bg-surface rounded-xl border border-surface-variant overflow-hidden hover:shadow-[0_12px_32px_-8px_rgba(146,70,90,0.15)] transition-all duration-300 relative">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img alt="Tres Leches" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdLH41q8wbrPp_i5gd_fUoy5GeEKwMFQVyukjukTwaY8cMlMC6Ph1S0nFsu6URCby9lOcX0uqgWYy8sXTZ7CJWQuF6mcYvbiFGgdxZADmFSUWyRQIPHKWIGaxZgTbT2LBVTKetnVrbtqaPfB7OG_KgMelnQ3wwyub8FQSWngWyzXY7sJ4mO7T7_RHijKJUh5CMO0pj4Qp3p9hCL9NFB2xndatjG-BefCnhXOqaDuMaGLbsiOkZgTaj3T-fl-2xmRXxz8wG9e7aLnB1"/>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-[20px] font-semibold text-on-surface mb-2">Tres Leches</h3>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group bg-surface rounded-xl border border-surface-variant overflow-hidden hover:shadow-[0_12px_32px_-8px_rgba(146,70,90,0.15)] transition-all duration-300 relative">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img alt="Red Velvet" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAve3olxN5J-5E-z4_hFByysFiOOQUXxpPuh4irtmDqpC2aHqtxZS3oB7hghkqpGvIK2xwS10cdYIVWgJTehX4PCQec_-UEgCsI2BRqYgN2QfDD0N0PCNH4cZscdiblZs4oh2NuyK6QgPleeKMqLBEf7jsrdTgMWNJSSII1wEgcpnnLXNK8XHDDSTOHToDdX3E9u6pyxaULGBg04TFkGPNiEXIhXW4AQvIIIpwziWWNe5kvEZvziA9H8kBg-2fUTVuvH7Uevq72_w9J"/>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-[20px] font-semibold text-on-surface mb-2">Red Velvet</h3>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group bg-surface rounded-xl border border-surface-variant overflow-hidden hover:shadow-[0_12px_32px_-8px_rgba(146,70,90,0.15)] transition-all duration-300 relative">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img alt="Cheesecake" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5YP9_tXDN4Sb5XeEN8x_K1s0gICUK1-l1vAfB1vKFpoSrRnBStxToOf4R-kRVi5GPOXHHXLyNlODru9L-MdLEq5bfpoAckUUmwLgawdMLjtknR1t-rB55SFsm29PwQ9H4ZvEb-eV1VoEcVlSEylZZMZRMY3lf0lH51oftTsX5fqTo6KhYdW7VgTLGs7xmC36sNknJi5TBDCj8XpuiaX6S2X2NKa6TM1UJSr5azLMoESHvXHQT5Rp6Y7yXjVIZR_97CMC3qxWzqvcL"/>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-[20px] font-semibold text-on-surface mb-2">Cheesecake</h3>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group bg-surface rounded-xl border border-surface-variant overflow-hidden hover:shadow-[0_12px_32px_-8px_rgba(146,70,90,0.15)] transition-all duration-300 relative">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img alt="Nuez" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWss-dPT1jLULfj5A4Uv5Gdz-oG_GGVwLg_Or1QmJe5FOzcWFgoyc-lnKOrFWllx6udQ2EXdtvG3MjyavSSfByLsalaGWKPM1jYjDHVBBeDnUMJOnXwk7XzGQ06Eb7tHho1lm1cVRGB-6GWuL4V7PcypJfTqKOV1Qmg6fmZrYAYcaf9XBj8ERYpzhdAOvgd00bEuVukPsYP22jIcAYcfZKxYKvOY6YwijkTAfWaLmGpAis-eDUEVpWPWy19zY5CmN2mbdGZ5hzMnTP"/>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-[20px] font-semibold text-on-surface mb-2">Nuez</h3>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group bg-surface rounded-xl border border-surface-variant overflow-hidden hover:shadow-[0_12px_32px_-8px_rgba(146,70,90,0.15)] transition-all duration-300 relative">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img alt="Vainilla" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAe-cdV4L536r2ckBDzpmgRUDuISGJHIOQcLHVgTeuusSKvFxjsQqyhbrEts12Sliz5825HINC9Fb3iwBxQfcJ35cvdhHuuTuHHZzYYrVycRA80ZMHdPBsBVd2G9NsR4tz93ysZ_hllZQRLKch8DqxTGQUr2Xz_dRxvdU__1PHG0WI08zI7jOlcHaWDpOvBPyWqp-d9OQKN51BVd2dEGJAO6QbPDxO-3sCpIT9sAHhWoQp6QKTl30uiDYBV5hfMr2H7CfwdnZe19Gbn"/>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-[20px] font-semibold text-on-surface mb-2">Vainilla</h3>
+</div>
+</div>
+<!-- Product Card 7 -->
+<div class="group bg-surface rounded-xl border border-surface-variant overflow-hidden hover:shadow-[0_12px_32px_-8px_rgba(146,70,90,0.15)] transition-all duration-300 relative">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img alt="Zanahoria" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6lI4KQvD30AOn3c-9KZ2H3NiE41O8sq3vw9PDIiHn3T2BTUuvFhbwMdQWcNm-UBd3xRz7VJ4W5YXdzrrz2a8a44qPDLE5kFENDIK6Ox0eFylWdDVx5PyZJf04OWUHuJbi5RXYSbR1AVa4dNSuT1HCDjKVoYAunhMj0520t05TLGcqxKxaOHYmFxxk7z3JSYmNlHQ07kFLkb5LZxUZnJW-kLuQCxu9UR1JEW4zBLUZQwVb7nttxlapLjJqPQY7U5nPTMG8fNHnT66G"/>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-[20px] font-semibold text-on-surface mb-2">Zanahoria</h3>
+</div>
+</div>
+<!-- Product Card 8 -->
+<div class="group bg-surface rounded-xl border border-surface-variant overflow-hidden hover:shadow-[0_12px_32px_-8px_rgba(146,70,90,0.15)] transition-all duration-300 relative">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img alt="Chocoflan" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0LNyJfyWrKZzRNrm7U08BdLSGebiA2Q42HBpBRfT1gdWLrPbBqL0-w0oOL1sRSCJP3hTq3CjOB-2u5tu2mV-5Md8hhSB1vq4Ou2wM4IBAOngghN3eaSMBocWTztZgRgDNeHSbcLOCFbe6VPK464fVKOJQL-ugjLpsFXTOHnNelF6TAnTDuQLRmfuHSyN90MlOTIEWeKVvb32km2XzYJYQZO-nOoZhE63abniYD0X_BbuWqjBpyzde4HpgSzMKKFPTqHUpuRdhTwAq"/>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-[20px] font-semibold text-on-surface mb-2">Chocoflan</h3>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="inline-flex items-center gap-2 text-primary hover:text-on-primary-fixed-variant font-label-md text-label-md transition-colors group">
+                        Ver todo el catálogo
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" style="font-variation-settings: 'FILL' 0;">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 3. Pastel Personalizable Section -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-gutter items-center">
+<div class="rounded-xl overflow-hidden shadow-lg border border-surface-variant">
+<img alt="Diseña tu pastel ideal" class="w-full h-auto object-cover aspect-[4/3] md:aspect-square" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9DIXGo08Xus2ZgSEvGXqpYD_vtv95r9H-C_KOKIBt5x0gRxxMLQ2LOv0A8PxVzRKUJc0S86zjo3PAlhe-CYTNEaJplcVGsk1jLmK09JtJ0zQUDr-UFA_N5nSHwUnxxmYL3QRHkE8WA_v-piwCIdklPB5SJTsBCkKXJPlzw3tLbax8cY2xFRL5b8HFqNlZZkZFY4tX7Cfcg9sQ6RIi5JU9I7Kt4DjiYa7izNsoFx7FTvFwQVDReMIWPNonbISVo_sNHW-KkhQrSGJ-"/>
+</div>
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Diseña tu pastel ideal</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+                    Tú eliges el sabor y el diseño que más te guste. Hacemos realidad el pastel de tus sueños para cualquier ocasión especial.
+                </p>
+<div class="bg-primary-container/20 p-6 rounded-lg border border-primary-container">
+<p class="font-body-md text-body-md text-on-surface-variant">
+<strong class="text-on-surface">El precio y tamaño dependen de la cantidad de personas.</strong><br/>
+                        Costo: $30 MXN por persona.
+                    </p>
+</div>
+<a href="https://wa.me/523343249654" target="_blank" rel="noopener noreferrer" class="mt-8 inline-block text-center bg-primary text-on-primary px-8 py-4 rounded-md font-label-md text-label-md hover:bg-on-primary-fixed-variant transition-all hover:-translate-y-1 shadow-[0_8px_24px_-4px_rgba(146,70,90,0.3)]">
+                    Cotizar ahora
+                </a>
+</div>
+</div>
+</section>
+<!-- 4. "Recompensa por recomendación" Section -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop relative overflow-hidden" id="recomendaciones">
+<div class="absolute inset-0 z-0">
+<img alt="Candy Background" class="w-full h-full object-cover opacity-20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI2rC5npola52BnaURy8l34IiTDIhp7I1VYpxiNDvlb5jyFlvuAKq2a2Z-8XxaHJrl1FBZkUVcZ8tnWQUVGy1pFWTWfrBW2KM5ljyT1gT5MlY-dxj2R93wUwH68SuGCgPJFnOivXBb0JlIlaeJ-tK6DX5nqPqwHwXvno0AYHyyoPdamOhCuMY-qdNlnS2nTlRXqR8uiAW7WTMiAglj7kZOHTJpwDHv6hJABWz2ZgD8S4agm6ICgi4e8ivubLBGtP36tahS_5EMCakM"/>
+<div class="absolute inset-0 bg-secondary-container/90 backdrop-blur-[2px]"></div>
+</div>
+<div class="relative z-10 max-w-4xl mx-auto text-center bg-surface/80 backdrop-blur-md p-10 md:p-16 rounded-2xl border border-surface-variant shadow-[0_20px_40px_-12px_rgba(66,106,93,0.1)]">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-secondary text-on-secondary mb-6 shadow-md">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-secondary-container mb-6">Recompensa por recomendación</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 leading-relaxed">
+<strong class="text-on-surface font-semibold">¡Gana un 8% por cada recomendación!</strong><br/>
+                    Cuando recomiendes La casa dulce de Wii y tu referido realice una compra, te llevas el 8% del valor del producto como agradecimiento por compartir nuestra dulzura.
+                </p>
+
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-high dark:bg-surface-container-highest w-full rounded-t-xl border-t border-outline-variant dark:border-outline flat no shadows mt-12" id="contacto">
+<div class="flex flex-col md:flex-row justify-between items-center py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-8">
+<div class="text-center md:text-left">
+<div class="font-headline-lg text-headline-lg text-primary dark:text-inverse-primary mb-2">
+                    La casa dulce de Wii
+                </div>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-6">
+                    "Cada postre cuenta una historia dulce."
+                </p><p class="font-body-md text-body-md text-on-surface-variant font-medium">Repostera: María Luisa Ponce Carvajal</p>
+</div>
+<div class="flex flex-col gap-4">
+<a class="flex items-center gap-3 text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-inverse-primary transition-all duration-300 font-body-md text-body-md" href="mailto:m.luisaponce3@gmail.com">
+<span class="material-symbols-outlined text-[24px]">mail</span>
+m.luisaponce3@gmail.com
+</a>
+<a class="flex items-center gap-3 text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-inverse-primary transition-all duration-300 font-body-md text-body-md" href="tel:3343249654"><span class="material-symbols-outlined text-[24px]">call</span> 3343249654</a>
+<div class="flex items-center gap-3 text-secondary dark:text-secondary-fixed-dim font-body-md text-body-md">
+<span class="material-symbols-outlined text-[24px]">location_on</span>
+Av. de la cruz
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 sm:gap-8 items-center text-center">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-300" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-300" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-300" href="#">Shipping Info</a>
+</div>
+</div>
+<div class="text-center py-6 border-t border-surface-variant/50">
+<p class="font-body-md text-[14px] text-on-surface-variant">
+                © 2024 La casa dulce de Wii Hecho en casa Bakery. All rights reserved.
+            </p>
+</div>
+</footer>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform hover:shadow-xl" href="https://wa.me/523343249654" rel="noopener noreferrer" target="_blank">
+<svg class="w-8 h-8 fill-current" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"></path>
+</svg>
+</a>
+</body></html>
